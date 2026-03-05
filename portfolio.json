@@ -1,0 +1,25 @@
+{
+    "projects": [
+        {
+            "title": "Project 1",
+            "description": "Description of project 1.",
+            "link": "http://example.com/project1"
+        },
+        {
+            "title": "Project 2",
+            "description": "Description of project 2.",
+            "link": "http://example.com/project2"
+        }
+    ],
+
+    
+        "skills": [
+          { "name": "Web Development", "level": 80 },
+          { "name": "Data Science", "level": 70 },
+          { "name": "Machine Learning", "level": 90 },
+          { "name": "Android Development", "level": 80 }
+        ]
+      
+      
+
+}

@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Parihar — Software Developer Portfolio</title>
+    <meta name="description"
+        content="Vivekkumar Parihar — Computer Science undergraduate with hands-on experience in Android development, AI-based tools, and full-stack web development.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ======================== NAVBAR ======================== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-dot"></span>
+                Vivek Parihar
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="javascript:void(0)" class="nav-cta" id="resume-btn" onclick="openResumeModal()">Resume <span
+                    class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">description</span></a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-container">
+            <div class="hero-text">
+                <p class="hero-greeting">👋 Welcome to my Portfolio</p>
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Software</span>
+                    <span class="hero-title-line accent">Developer</span>
+                </h1>
+                <p class="hero-description">
+                    Computer Science undergraduate with hands-on experience in Android development and AI-based tools.
+                    Seeking opportunities in Mobile App Development or AI Engineering.
+                </p>
+                <p class="hero-stack">Tech Stack: <span>Java, Python, JavaScript, React, Flask, Laravel</span></p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects <span
+                            class="material-icons-outlined">arrow_forward</span></a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Vivek-vp123" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/vivek-parihar-29b27027b" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:vivekparihar751@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrap">
+                <div class="hero-image-glow"></div>
+                <img src="vivek.png" alt="Vivek Parihar - Developer" class="hero-image">
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span class="material-icons-outlined">expand_more</span>
+        </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section id="about">
+        <div class="section-container">
+            <p class="section-label"><span class="label-dot"></span> Discovery</p>
+            <h2 class="section-title">Mastering the Art of Engineering</h2>
+            <div class="about-grid">
+                <div class="about-main">
+                    <h3>Background in Computer Science</h3>
+                    <p>
+                        Dedicated to mastering the art of software engineering. My journey is defined by a deep focus on
+                        clean architecture, best practices, and performance optimization. I believe that writing code is
+                        not just about functionality, but about creating sustainable and elegant systems that solve
+                        real-world problems.
+                    </p>
+                    <p>
+                        I'm a B.Tech CSE student at Priyadarshini College of Engineering, Nagpur with experience in
+                        Android development, full-stack web apps, and machine learning. I'm passionate about building
+                        impactful technology.
+                    </p>
+                </div>
+                <div class="about-cards">
+                    <div class="about-card">
+                        <span class="material-icons-outlined about-card-icon">code</span>
+                        <h4>Android & Full-Stack Developer</h4>
+                        <p>Expertise in Java, React, Python, and Laravel for building high-performance web & mobile
+                            applications.</p>
+                    </div>
+                    <div class="about-card">
+                        <span class="material-icons-outlined about-card-icon">psychology</span>
+                        <h4>ML & NLP Enthusiast</h4>
+                        <p>Building AI-driven tools using Python, spaCy, HuggingFace, and data-driven solutions for
+                            real-world automation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="14">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SKILLS ======================== -->
+    <section id="skills">
+        <div class="section-container">
+            <p class="section-label"><span class="label-dot"></span> Technical Expertise</p>
+            <h2 class="section-title">Crafting Digital Infrastructures.</h2>
+            <p class="section-subtitle">A comprehensive breakdown of my full-stack capabilities, specializing in web
+                ecosystems and scalable backend architectures.</p>
+
+            <div class="skills-tabs">
+                <button class="skill-tab active" data-tab="programming">
+                    <span class="material-icons-outlined">terminal</span> Programming
+                </button>
+                <button class="skill-tab" data-tab="frontend">
+                    <span class="material-icons-outlined">web</span> Frontend
+                </button>
+                <button class="skill-tab" data-tab="backend">
+                    <span class="material-icons-outlined">dns</span> Backend & DB
+                </button>
+                <button class="skill-tab" data-tab="tools">
+                    <span class="material-icons-outlined">build</span> Tools
+                </button>
+            </div>
+
+            <div class="skills-showcase">
+                <div class="skill-panel active" id="panel-programming">
+                    <div class="skill-card-grid">
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-js-square skill-icon"></i>
+                                <span class="skill-card-name">JavaScript</span>
+                            </div>
+                            <p class="skill-card-desc">ES6+, DOM, Async</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-python skill-icon"></i>
+                                <span class="skill-card-name">Python</span>
+                            </div>
+                            <p class="skill-card-desc">Django, Flask, ML</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-java skill-icon"></i>
+                                <span class="skill-card-name">Java</span>
+                            </div>
+                            <p class="skill-card-desc">DSA, OOP, GUI</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-php skill-icon"></i>
+                                <span class="skill-card-name">PHP</span>
+                            </div>
+                            <p class="skill-card-desc">Laravel, APIs</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-frontend">
+                    <div class="skill-card-grid">
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-react skill-icon"></i>
+                                <span class="skill-card-name">React</span>
+                            </div>
+                            <p class="skill-card-desc">Hooks, Context, Router</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-html5 skill-icon"></i>
+                                <span class="skill-card-name">HTML5 / CSS3</span>
+                            </div>
+                            <p class="skill-card-desc">Semantic, Responsive</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-bootstrap skill-icon"></i>
+                                <span class="skill-card-name">Bootstrap</span>
+                            </div>
+                            <p class="skill-card-desc">Grid, Components</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-js skill-icon"></i>
+                                <span class="skill-card-name">jQuery</span>
+                            </div>
+                            <p class="skill-card-desc">DOM, Animations</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-backend">
+                    <div class="skill-card-grid">
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-python skill-icon"></i>
+                                <span class="skill-card-name">Django</span>
+                            </div>
+                            <p class="skill-card-desc">REST, ORM, Auth</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <span class="material-icons-outlined skill-icon">storage</span>
+                                <span class="skill-card-name">SQL (MySQL)</span>
+                            </div>
+                            <p class="skill-card-desc">Joins, Indexes, Queries</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <span class="material-icons-outlined skill-icon">cloud</span>
+                                <span class="skill-card-name">MongoDB</span>
+                            </div>
+                            <p class="skill-card-desc">NoSQL, Aggregation</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-node-js skill-icon"></i>
+                                <span class="skill-card-name">Node.js</span>
+                            </div>
+                            <p class="skill-card-desc">Express, REST APIs</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-tools">
+                    <div class="skill-card-grid">
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-git-alt skill-icon"></i>
+                                <span class="skill-card-name">Git & GitHub</span>
+                            </div>
+                            <p class="skill-card-desc">Version Control, CI</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-docker skill-icon"></i>
+                                <span class="skill-card-name">Docker</span>
+                            </div>
+                            <p class="skill-card-desc">Containers, Compose</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="65"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <i class="fab fa-android skill-icon"></i>
+                                <span class="skill-card-name">Android Studio</span>
+                            </div>
+                            <p class="skill-card-desc">Kotlin, Jetpack Compose, XML</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-card-header">
+                                <span class="material-icons-outlined skill-icon">code</span>
+                                <span class="skill-card-name">VS Code</span>
+                            </div>
+                            <p class="skill-card-desc">Extensions, Debug</p>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" data-level="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== EXPERIENCE ======================== -->
+    <section id="experience">
+        <div class="section-container">
+            <p class="section-label"><span class="label-dot"></span> Professional Journey</p>
+            <h2 class="section-title">Experience & Education</h2>
+            <div class="timeline">
+                <!-- Experience 1: Synergius Tech (Current) -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span class="date-badge">July 2025 – Present</span>
+                        <span class="date-type">Current Role</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Android Developer Intern</h3>
+                        <p class="timeline-company">Synergius Tech</p>
+                        <ul class="timeline-list">
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Developing
+                                full-stack Android apps using Java/Kotlin with Firebase and REST APIs.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Managing codebase
+                                with Git for version control and team collaboration.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Building responsive
+                                UI/UX and integrating backend services.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2: IT Networkz -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span class="date-badge">Aug 2022</span>
+                        <span class="date-type">Internship</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Android Developer Intern</h3>
+                        <p class="timeline-company">IT Networkz Pvt. Ltd.</p>
+                        <ul class="timeline-list">
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Developed Android
+                                applications using Java and Android Studio.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Focused on UI/UX
+                                design and data persistence using SharedPreferences.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Gained foundational
+                                experience in mobile app development lifecycle.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span class="date-badge">2023 – Present</span>
+                        <span class="date-type">Education</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science & Engineering</h3>
+                        <p class="timeline-company">Priyadarshini College of Engineering, Nagpur</p>
+                        <ul class="timeline-list">
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Pursuing B.Tech CSE
+                                with focus on Android development and AI/ML.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Active in
+                                open-source contributions and tech communities.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span class="date-badge">2020 – 2023</span>
+                        <span class="date-type">Diploma</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Diploma in Computer Technology</h3>
+                        <p class="timeline-company">Government Polytechnic, Bramhapuri</p>
+                        <ul class="timeline-list">
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Completed diploma
+                                in Computer Technology with strong fundamentals.</li>
+                            <li><span class="material-icons-outlined check-icon">check_circle</span> Built foundational
+                                knowledge in programming, databases, and networking.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== PROJECTS ======================== -->
+    <section id="projects">
+        <div class="section-container">
+            <p class="section-label"><span class="label-dot"></span> Showcase</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A curated selection of high-performance web applications and scalable
+                architectures engineered for efficiency.</p>
+
+            <div class="projects-grid" id="projects-container">
+                <!-- 1. AI Resume Screening Tool -->
+                <div class="project-card featured">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">description</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123/Resume-Screening-Tool" class="project-link-btn"
+                                target="_blank"><span class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>AI Resume Screening Tool</h3>
+                        <p>Python-based parser that extracts structured info from resumes using NLP & ML. Features ATS
+                            scoring, job matching, and secure user authentication.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Flask</span><span>React</span><span>spaCy</span><span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2. JanMitra -->
+                <div class="project-card featured">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">apartment</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123/janmitra" class="project-link-btn"
+                                target="_blank"><span class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>JanMitra — Society Management</h3>
+                        <p>Full-stack society management platform with web admin panel, mobile app, and backend API.
+                            Handles society registration, approvals, and role-based access.</p>
+                        <div class="project-tags">
+                            <span>TypeScript</span><span>React</span><span>Expo</span><span>Node.js</span><span>Turborepo</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3. Rent Manager Android App -->
+                <div class="project-card">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">phone_android</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123/Rent-Manager-Android-App" class="project-link-btn"
+                                target="_blank"><span class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Rent Manager Android App</h3>
+                        <p>Native Android application to manage room and mess rent tracking with SharedPreferences for
+                            persistent local data storage.</p>
+                        <div class="project-tags">
+                            <span>Java</span><span>Android SDK</span><span>SharedPreferences</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 4. Loan Management System -->
+                <div class="project-card">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">account_balance</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123/Loan-Management-System-Ad-Java"
+                                class="project-link-btn" target="_blank"><span
+                                    class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Loan Management System</h3>
+                        <p>Java desktop GUI application for loan calculation, amortization schedules, and record
+                            management with MySQL database connectivity.</p>
+                        <div class="project-tags">
+                            <span>Java</span><span>JavaFX</span><span>MySQL</span><span>Maven</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5. Weather App -->
+                <div class="project-card">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">cloud</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123/weatherapp" class="project-link-btn"
+                                target="_blank"><span class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Weather App</h3>
+                        <p>Real-time weather application that fetches live data using OpenWeatherMap API with a clean,
+                            intuitive user interface.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>API Integration</span><span>OpenWeatherMap</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 6. StudyZone - Laravel Blog -->
+                <div class="project-card">
+                    <div class="project-card-image">
+                        <div class="project-placeholder-img">
+                            <span class="material-icons-outlined">menu_book</span>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Vivek-vp123" class="project-link-btn" target="_blank"><span
+                                    class="material-icons-outlined">open_in_new</span></a>
+                        </div>
+                    </div>
+                    <div class="project-card-body">
+                        <h3>StudyZone — Laravel Blog</h3>
+                        <p>Educational blog platform built as a final year diploma project with role-based
+                            authentication and content management system.</p>
+                        <div class="project-tags">
+                            <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-cta">
+                    <h2>Let's Build Something Great</h2>
+                    <p>Ready to take your project to the next level? Reach out for collaborations or inquiries.</p>
+                    <div class="contact-info-grid">
+                        <div class="contact-info-item">
+                            <span class="material-icons-outlined">alternate_email</span>
+                            <div>
+                                <span class="contact-info-label">Email me at</span>
+                                <a href="mailto:vivekparihar751@gmail.com">vivekparihar751@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="material-icons-outlined">location_on</span>
+                            <div>
+                                <span class="contact-info-label">Current Location</span>
+                                <span>Nagpur, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <span class="contact-social-label">Find me on</span>
+                        <div class="contact-social-links">
+                            <a href="https://linkedin.com/in/vivek-parihar-29b27027b" target="_blank"
+                                aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Vivek-vp123" target="_blank" aria-label="GitHub"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="mailto:vivekparihar751@gmail.com" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form id="contact-form">
+                        <input type="hidden" name="access_key" value="af29fff4-f54a-4683-8a63-5698bb66c6c8">
+                        <input type="hidden" name="subject" value="New Portfolio Contact — vivekparihar.dev">
+                        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                        <input type="hidden" name="redirect" value="false">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="project">Project Inquiry</label>
+                            <input type="text" id="project" name="project" placeholder="e.g., Website Redesign">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="4"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message <span
+                                class="material-icons-outlined">send</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main">
+                <p>&copy; 2025 Vivek Parihar. Designed for the future.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================== RESUME MODAL ======================== -->
+    <div class="resume-modal" id="resume-modal">
+        <div class="resume-modal-backdrop" onclick="closeResumeModal()"></div>
+        <div class="resume-modal-container">
+            <div class="resume-modal-header">
+                <h3><span class="material-icons-outlined"
+                        style="vertical-align:middle;margin-right:8px;">description</span>My Resume</h3>
+                <div class="resume-modal-actions">
+                    <a href="Vivek_Resume_1.0.pdf" download="Vivek_Parihar_Resume.pdf"
+                        class="btn btn-primary resume-download-btn">
+                        <span class="material-icons-outlined">download</span> Download PDF
+                    </a>
+                    <button class="resume-close-btn" onclick="closeResumeModal()">
+                        <span class="material-icons-outlined">close</span>
+                    </button>
+                </div>
+            </div>
+            <div class="resume-modal-body">
+                <iframe src="Vivek_Resume_1.0.pdf" title="Vivek Parihar Resume" id="resume-iframe"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
